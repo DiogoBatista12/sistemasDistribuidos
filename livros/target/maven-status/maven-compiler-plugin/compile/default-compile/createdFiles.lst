@@ -1,0 +1,5 @@
+br\edu\biblioteca\livros\Livro.class
+br\edu\biblioteca\livros\LivrosApplication.class
+br\edu\biblioteca\livros\LivroController.class
+br\edu\biblioteca\livros\LivroController$Dados.class
+br\edu\biblioteca\livros\LivroRepository.class

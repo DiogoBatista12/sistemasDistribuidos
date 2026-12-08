@@ -1,0 +1,7 @@
+br\edu\biblioteca\emprestimos\EmprestimoRepository.class
+br\edu\biblioteca\emprestimos\Emprestimo.class
+br\edu\biblioteca\emprestimos\EmprestimosApplication.class
+br\edu\biblioteca\emprestimos\LivrosClient$LivroConsultado.class
+br\edu\biblioteca\emprestimos\LivrosClient.class
+br\edu\biblioteca\emprestimos\EmprestimoController$Dados.class
+br\edu\biblioteca\emprestimos\EmprestimoController.class
