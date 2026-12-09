@@ -20,7 +20,18 @@ public class LivroController {
     }
 
     @GetMapping
-    public List<Livro> listar() {
+    public List<Livro> listar(@RequestParam(required = false) String titulo,
+                              @RequestParam(required = false) Boolean disponivel) {
+        boolean filtraTitulo = titulo != null && !titulo.isBlank();
+        if (filtraTitulo && disponivel != null) {
+            return repositorio.findByTituloContainingIgnoreCaseAndDisponivel(titulo, disponivel);
+        }
+        if (filtraTitulo) {
+            return repositorio.findByTituloContainingIgnoreCase(titulo);
+        }
+        if (disponivel != null) {
+            return repositorio.findByDisponivel(disponivel);
+        }
         return repositorio.findAll();
     }
 

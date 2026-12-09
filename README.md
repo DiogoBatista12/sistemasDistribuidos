@@ -75,3 +75,15 @@ com `PUT /emprestimos/{id}`.
 - Excluir um empréstimo libera sua vaga para um novo cadastro. Edite ou
   exclua o empréstimo antes de excluir o livro correspondente para evitar
   que o empréstimo fique apontando para um livro que saiu do catálogo.
+
+## Filtros na listagem de livros
+
+`GET /livros` aceita filtros opcionais, que podem ser combinados:
+
+| Parâmetro | Exemplo | Efeito |
+| --- | --- | --- |
+| `titulo` | `/livros?titulo=casmurro` | Livros cujo título contém o texto, sem diferenciar maiúsculas |
+| `disponivel` | `/livros?disponivel=true` | Apenas livros disponíveis (`true`) ou indisponíveis (`false`) |
+| ambos | `/livros?titulo=dom&disponivel=true` | Combina os dois filtros |
+
+Sem parâmetros, a listagem continua devolvendo todos os livros.
